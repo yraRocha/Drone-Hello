@@ -1,0 +1,9 @@
+kind: pipeline
+type: kubernetes
+name: default
+
+steps:
+- name: hello
+  image: alpine
+  commands:
+  - echo "Hello from Drone CI on Kubernetes!"
